@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1039,
+  "structure": "umbrella",
+  "slug": "financebrokercentralcoast-108",
+  "project": "mortgage-broker-central-coast-local-options-compared-db15363387",
+  "parent_t1_ref": "financebrokercentralcoast-153",
+  "node_role": "feeder",
+  "money_target": "financebrokercentralcoast.com.au",
+  "primary_kw": "mortgage broker central coast local options compared",
+  "intended_url": "https://aumedia.neocities.org/mortgage-broker-central-coast-local-options-compared-db15363387/",
+  "tier": "T2",
+  "writeback_nonce": "22d804e17887d6b1",
+  "links": [
+    {
+      "target_url": "http://mortgage-broker-central-coast-red-flags-bdc06f8f2b465d702b344a9.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "this mortgage broker central coast red flags guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
